@@ -1,5 +1,8 @@
 ## COPY PASTA
 
+/home/admi/go/bin/golangci-lint run $gopackages
+
+
 ```go
        [{
 		input:  "SELECT ST_AsText(ST_GeomCollFromWKB(0x010100000000000000000022400000000000002240))",
